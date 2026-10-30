@@ -35,12 +35,12 @@
     android-tools
     flavours                    # theme and colour scheme manager
     remmina                     # Remote desktop client written in GTK
+    qwen-code                   # Coding agent that lives in digital world
     tailscale                   # Node agent for Tailscale, a mesh VPN built on WireGuard
     teamviewer                  # remote desktop and support software
     virt-viewer                 # viewer for virtual machine consoles
     virt-manager                # graphical virtual machine manager
     
-
     # [[PHD]]
     jupyter                     # notebooks for research, experiments, and teaching
     libreoffice                 # office suite for documents, spreadsheets, and presentations
@@ -109,6 +109,7 @@
     gfold                       # tree-style Git repository status viewer
     openconnect                 # VPN client for Cisco/AnyConnect compatible VPNs
     guvcview                    # webcam viewer and capture tool
+    herdr                       # Agent multiplexer that lives in your terminal.
     htop                        # interactive process viewer
     hyprfm                      # Dynamic tiling Wayland compositor that doesn't sacrifice on its looks
     imagemagick                 # image conversion and manipulation tools
@@ -133,6 +134,7 @@
     ncmpcpp                     # MPD music client
     nodejs                      # Node.js JavaScript runtime
     ntfs3g                      # NTFS filesystem support
+    obs-studio                  # Free and open source software for video recording and live streaming
     openssh                     # SSH client and server tools
     parted                      # Create, destroy, resize, check, and copy partitions
     pavucontrol                 # PulseAudio volume control GUI
@@ -141,6 +143,7 @@
     polkit                      # privilege management framework
     polkit_gnome                # GNOME agent for polkit authentication prompts
     procs                       # modern replacement for ps
+    presenterm                  # Terminal Based slideslow tool
     psmisc                      # miscellaneous process management tools
     ptouch-print                # print labels to Brother P-touch devices
     pulseaudioFull              # full PulseAudio sound server package
