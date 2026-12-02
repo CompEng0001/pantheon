@@ -2,7 +2,8 @@ vim.g.mapleader = " "
 vim.g.maplocalleader = " "
 
 require("options")
-require("plugins")
+require("plugins") -- settings for Vimscript plugins
+require("plugin_manager") -- bootstrap lazy.nvim and load local plugins
 require("colorscheme")
 require("lsp")
 require("diagnostics")

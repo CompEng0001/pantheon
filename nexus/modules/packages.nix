@@ -40,7 +40,7 @@
     teamviewer                  # remote desktop and support software
     virt-viewer                 # viewer for virtual machine consoles
     virt-manager                # graphical virtual machine manager
-    
+
     # [[PHD]]
     jupyter                     # notebooks for research, experiments, and teaching
     libreoffice                 # office suite for documents, spreadsheets, and presentations
@@ -67,6 +67,7 @@
     # [[SOCIAL]]
     discord                     # chat, voice, and community platform
     signal-desktop              # desktop client for Signal messaging
+    teams-for-linux
 
     # [[Terminal]]
     alacritty                   # GPU-accelerated terminal emulator

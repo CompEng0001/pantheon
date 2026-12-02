@@ -151,6 +151,36 @@ window-rule {
     open-floating true
 }
 
+window-rule {
+    match app-id="^teams-for-linux$" title="^Teams for Linux - Screen is being shared$"
+
+    open-floating true
+    open-focused false
+    open-maximized false
+    open-maximized-to-edges false
+
+    default-column-width {
+        fixed 500
+    }
+
+    default-window-height {
+        fixed 80
+    }
+
+    default-floating-position x=20 y=20 relative-to="bottom-left"
+
+    focus-ring {
+        off
+    }
+
+    border {
+        off
+    }
+
+    shadow {
+        off
+    }
+}
 // Example: block out two password managers from screen capture.
 // (This example rule is commented out with a "/-" in front.)
 window-rule {
@@ -191,7 +221,6 @@ window-rule {
 window-rule {
     geometry-corner-radius 4
     clip-to-geometry true
-    open-floating false
 }
 
 binds {

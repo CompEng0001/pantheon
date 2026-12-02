@@ -1,5 +1,5 @@
--- This file only configures plugins installed by Nix.  There is no Lua plugin
--- manager in ~/.config/nvim.
+-- Settings for Vimscript plugins (installed by lazy.nvim).
+-- Lua plugin setup lives in plugin_manager.lua.
 
 -- indentLine.
 vim.g.indentLine_char_list = { "|", "¦", "┆", "┊" }
@@ -8,60 +8,54 @@ vim.g.indentLine_fileTypeExclude = { "help", "main", "netrw", "json" }
 
 -- vim-better-whitespace.  This plugin provides :StripWhitespace.
 vim.g.better_whitespace_filetypes_blacklist = {
-  "diff",
-  "gitcommit",
-  "help",
-  "markdown",
-  "netrw",
+	"diff",
+	"gitcommit",
+	"help",
+	"markdown",
+	"netrw",
 }
 
 vim.keymap.set("n", "<leader>sw", "<cmd>StripWhitespace<cr>", {
-  silent = true,
-  desc = "Strip trailing whitespace",
+	silent = true,
+	desc = "Strip trailing whitespace",
 })
 
 -- vim-signify.
 -- updatetime is set to 100 in options.lua so signs refresh quickly.
 
 -- Goyo + Limelight.
-vim.g.limelight_default_coefficient = 0.7
+
+-- Explicit dimming colours for Tender.
+vim.g.limelight_conceal_ctermfg = 240
+vim.g.limelight_conceal_guifg = "#666666"
 
 local writing_group = vim.api.nvim_create_augroup("writing_plugins", { clear = true })
 
 vim.api.nvim_create_autocmd("User", {
-  group = writing_group,
-  pattern = "GoyoEnter",
-  callback = function()
-    pcall(vim.cmd, "Limelight")
-  end,
+	group = writing_group,
+	pattern = "GoyoEnter",
+	callback = function()
+		pcall(vim.cmd, "Limelight")
+	end,
 })
 
 vim.api.nvim_create_autocmd("User", {
-  group = writing_group,
-  pattern = "GoyoLeave",
-  callback = function()
-    pcall(vim.cmd, "Limelight!")
-  end,
+	group = writing_group,
+	pattern = "GoyoLeave",
+	callback = function()
+		pcall(vim.cmd, "Limelight!")
+	end,
 })
 
 vim.api.nvim_create_autocmd("VimEnter", {
-  group = writing_group,
-  callback = function()
-    pcall(vim.cmd, "Limelight 0.7")
-  end,
+	group = writing_group,
+	callback = function()
+		pcall(vim.cmd, "Limelight")
+	end,
 })
 
 -- vimtex.
 vim.g.tex_flavor = "latex"
-
--- vim-hexokinase.
-vim.g.Hexokinase_highlighters = { "backgroundfull" }
-vim.g.Hexokinase_refreshEvents = {
-  "TextChanged",
-  "TextChangedI",
-  "InsertLeave",
-  "BufRead",
-}
 
 -- minimap-vim.
 vim.g.minimap_auto_start = 1
